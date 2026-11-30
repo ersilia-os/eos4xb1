@@ -137,6 +137,3 @@ model/framework/fit/**
 !model/framework/fit/**/
 !model/framework/fit/**/.gitkeep
 !model/framework/fit/README.md
-
-#eosvc managed
-model/framework/fit/*
